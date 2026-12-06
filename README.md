@@ -1,5 +1,5 @@
 # EXPANGINE website: deployment checklist
-1. Replace `https://YOUR-DOMAIN.com` in every file with your real domain (find and replace across the folder) so canonical tags, Open Graph and the sitemap are correct.
+1. Replace `https://www.expangine.in` in every file with your real domain (find and replace across the folder) so canonical tags, Open Graph and the sitemap are correct.
 2. Upload the folder to any static host (Netlify, Vercel, Cloudflare Pages, GitHub Pages or cPanel). Set `404.html` as the error page.
 3. Confirm HTTPS is enabled, then submit `sitemap.xml` in Google Search Console.
 4. Confirm you have permission to show every project, including third-party brand names and the performance figures in the Local SEO project. Add genuine testimonials only with approval.
